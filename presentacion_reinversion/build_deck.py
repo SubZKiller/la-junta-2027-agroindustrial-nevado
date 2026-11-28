@@ -90,7 +90,69 @@ def make_charts():
     plt.savefig(c2_path)
     plt.close(fig)
 
-    return c1_path, c2_path
+    # Chart 3: Visual 12-month timeline with bifurcations
+    fig, ax = plt.subplots(figsize=(11.8, 4.3), dpi=200)
+    ax.set_xlim(-0.5, 11.5)
+    ax.set_ylim(-2.4, 2.5)
+    ax.axis("off")
+
+    months_t = ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"]
+    # Main timeline spine
+    ax.plot([0, 11], [0.2, 0.2], color="#0f2744", linewidth=3.5, zorder=1)
+    node_colors = [
+        "#64748b", "#64748b", "#64748b",  # Ene-Mar
+        "#d97706", "#1d5ba6", "#0d9488",  # Abr-Jun
+        "#1d5ba6", "#1d5ba6", "#1d5ba6",  # Jul-Sep
+        "#1d5ba6", "#0f2744", "#0f2744",  # Oct-Dic
+    ]
+    for i, m in enumerate(months_t):
+        ax.scatter(i, 0.2, s=220, color=node_colors[i], edgecolor="white", linewidth=2, zorder=3)
+        ax.text(i, 0.2, str(i + 1), ha="center", va="center", color="white", fontsize=8.5, fontweight="bold", zorder=4)
+        ax.text(i, -0.12, m, ha="center", va="top", color="#0f2744", fontsize=10, fontweight="bold")
+
+    # Top lane: Base / Positivo milestones
+    top_boxes = [
+        (1.0, 1.45, "ENE – MAR · Preparación\nCapEx $10.000 M · $0 reinversión\n(Mar: $121,1 M G3 en Positivo)", "#e2e8f0", "#334155"),
+        (3.0, 1.45, "ABR · Hito I4\nBase/Pos: I4 100 % ($700 M)\nAbre reinversión", "#fef3c7", "#92400e"),
+        (5.0, 1.45, "JUN · PRV-07\nVence sin multa ($300 M)\nValida ahorro > +3 %", "#ccfbf1", "#115e59"),
+        (6.8, 1.45, "JUL · Arranque I4\n+33 % café · Verifica\nmargen y recompras", "#dbeafe", "#1e40af"),
+        (9.3, 1.45, "AGO – OCT · Control\nOTIF ≥ 92 % · Recompras\n180 d · G4/G5 escalan", "#dbeafe", "#1e40af"),
+        (11.0, 1.45, "NOV–DIC\nPico dic.\nCierre 2028", "#e2e8f0", "#0f2744"),
+    ]
+    for x_pos, y_pos, txt, bg_c, fg_c in top_boxes:
+        ax.text(
+            x_pos, y_pos, txt, ha="center", va="center", fontsize=8.2, fontweight="bold", color=fg_c,
+            bbox=dict(boxstyle="round,pad=0.38", facecolor=bg_c, edgecolor=fg_c, linewidth=1.1)
+        )
+
+    # Arrows from timeline to top lane
+    for x_src, x_dst in [(1.0, 1.0), (3.0, 3.0), (5.0, 5.0), (6.0, 6.8), (8.5, 9.3), (11.0, 11.0)]:
+        ax.annotate("", xy=(x_dst, 0.92), xytext=(x_src, 0.36), arrowprops=dict(arrowstyle="->", color="#64748b", lw=1.2))
+
+    # Bottom lane: Bifurcations (SI -> ENTONCES)
+    bot_boxes = [
+        (3.2, -1.35, "BIFURCACIÓN ABRIL (Costa)\n• < $501,7 M: congela reinversión\n• $501,7–$699,9 M: Pesimista (cierra I4 en May)\n• ≥ $700 M: cierra I4 y abre reinv. en Abr", "#fff7ed", "#9a3412"),
+        (6.6, -1.35, "BIFURCACIÓN MAY–JUN\n• Subir de % exige 2 cierres seguidos\n• Bajar de % es inmediato al cierre\n• Pesimista: tope $150 M se agota en Jun", "#f1f5f9", "#1e293b"),
+        (9.9, -1.35, "BIFURCACIÓN JUL–DIC\n• OTIF < 92 %: G5 frena y corrige ruta\n• Sin evidencia: cupo vuelve a Tesorería\n• Pesimista Jul–Dic: 100 % a Tesorería", "#fef2f2", "#991b1b"),
+    ]
+    for x_pos, y_pos, txt, bg_c, fg_c in bot_boxes:
+        ax.text(
+            x_pos, y_pos, txt, ha="center", va="center", fontsize=8.0, color=fg_c,
+            bbox=dict(boxstyle="round,pad=0.4", facecolor=bg_c, edgecolor=fg_c, linewidth=1.1)
+        )
+
+    for x_src, x_dst in [(3.0, 3.2), (5.0, 6.6), (8.5, 9.9)]:
+        ax.annotate("", xy=(x_dst, -0.78), xytext=(x_src, -0.32), arrowprops=dict(arrowstyle="->", color="#9a3412", lw=1.2, ls="--"))
+
+    ax.text(-0.4, 2.32, "Ruta Base / Positivo (hitos mensuales)", fontsize=9.5, fontweight="bold", color="#0f2744")
+    ax.text(-0.4, -2.28, "Bifurcaciones de control (SI cae flujo, OTIF o falta evidencia → ENTONCES)", fontsize=9.5, fontweight="bold", color="#9a3412")
+
+    plt.tight_layout()
+    c3_path = os.path.join(CHART_DIR, "linea_tiempo_bifurcaciones.png")
+    plt.savefig(c3_path)
+    plt.close(fig)
+
+    return c1_path, c2_path, c3_path
 
 
 def add_header(slide, title, subtitle, page_num):
@@ -125,7 +187,7 @@ def add_header(slide, title, subtitle, page_num):
     fb = slide.shapes.add_textbox(Inches(0.6), Inches(7.05), Inches(12.1), Inches(0.3))
     ftf = fb.text_frame
     fp = ftf.paragraphs[0]
-    fp.text = f"Agroindustrial Nevado S.A.S. · Plan de Reinversión Mensual 2027 (Cifras en millones de COP)   |   {page_num} / 6"
+    fp.text = f"Agroindustrial Nevado S.A.S. · Plan de Reinversión Mensual 2027 (Cifras en millones de COP)   |   {page_num} / 7"
     fp.font.name = "Calibri"
     fp.font.size = Pt(9.5)
     fp.font.color.rgb = SLATE
@@ -186,7 +248,7 @@ def style_cell(cell, text, bold=False, bg=None, fg=DARK_TEXT, size=11, align=PP_
     p.font.color.rgb = fg
 
 
-def build_pptx(c1_path, c2_path):
+def build_pptx(c1_path, c2_path, c3_path):
     prs = Presentation()
     prs.slide_width = Inches(13.333)
     prs.slide_height = Inches(7.5)
@@ -283,9 +345,23 @@ def build_pptx(c1_path, c2_path):
     add_card(s3, 9.0, 3.3, 3.7, 1.75, "CIERRE DE ABRIL", "$700 M cubiertos", "Costa ($878,60 M) cubre el 100 % de I4 y libera $150,41 M para reinvertir.", AMBER)
     add_card(s3, 9.0, 5.25, 3.7, 1.55, "MAY – DIC (8 MESES)", "$500,41 M/mes", "Se reinvierte el 50 % ($4.153,69 M/año) y Tesorería retiene el otro 50 %.", TEAL)
 
-    # --- SLIDE 4: COMPARATIVO 3 ESCENARIOS ---
+    # --- SLIDE 4: LÍNEA DE TIEMPO Y BIFURCACIONES ---
+    s_tl = prs.slides.add_slide(blank)
+    add_header(s_tl, "Línea de tiempo 2027 y bifurcaciones mes a mes", "Qué ocurre cada mes en ruta Base/Positivo y qué decisión automática se activa si cambia el flujo o el OTIF", 4)
+    s_tl.shapes.add_picture(c3_path, Inches(0.55), Inches(1.45), width=Inches(12.2))
+
+    tl_note = s_tl.shapes.add_textbox(Inches(0.6), Inches(6.05), Inches(12.1), Inches(0.85))
+    tltf = tl_note.text_frame
+    tltf.word_wrap = True
+    tlp = tltf.paragraphs[0]
+    tlp.text = "Regla de oro de las bifurcaciones: en Pesimista ($501,70 M/mes Costa), I4 se completa en mayo y el tope de $150 M se agota en junio (Jul–Dic va 100 % a Tesorería: $4.034,18 M). En Base y Positivo, abril cubre I4 y la reinversión opera hasta diciembre."
+    tlp.font.name = "Calibri"
+    tlp.font.size = Pt(11.5)
+    tlp.font.color.rgb = DARK_TEXT
+
+    # --- SLIDE 5: COMPARATIVO 3 ESCENARIOS ---
     s4 = prs.slides.add_slide(blank)
-    add_header(s4, "Comparativo anual: Pesimista, Base y Positivo", "Incluso en el peor escenario, I4 queda cubierta en mayo antes del arranque de julio y Tesorería retiene más de $4.000 M", 4)
+    add_header(s4, "Comparativo anual: Pesimista, Base y Positivo", "Incluso en el peor escenario, I4 queda cubierta en mayo antes del arranque de julio y Tesorería retiene más de $4.000 M", 5)
 
     s4.shapes.add_picture(c2_path, Inches(0.55), Inches(1.5), width=Inches(6.9))
 
@@ -318,9 +394,9 @@ def build_pptx(c1_path, c2_path):
         AMBER
     )
 
-    # --- SLIDE 5: REPARTO POR ÁREA ---
+    # --- SLIDE 6: REPARTO POR ÁREA ---
     s5 = prs.slides.add_slide(blank)
-    add_header(s5, "¿En qué se reinvierte? Reparto por área (29 / 28 / 7 / 12 / 24 %)", "El 48 % compartido de I4 se divide en mitades iguales (24 % G1 y 24 % G5) para financiar acciones clave", 5)
+    add_header(s5, "¿En qué se reinvierte? Reparto por área (29 / 28 / 7 / 12 / 24 %)", "El 48 % compartido de I4 se divide en mitades iguales (24 % G1 y 24 % G5) para financiar acciones clave", 6)
 
     tbl5_shape = s5.shapes.add_table(6, 5, Inches(0.6), Inches(1.5), Inches(12.1), Inches(4.5))
     t5 = tbl5_shape.table
@@ -353,9 +429,9 @@ def build_pptx(c1_path, c2_path):
     np0.font.size = Pt(11)
     np0.font.color.rgb = SLATE
 
-    # --- SLIDE 6: CONCILIACIÓN Y 3 DECISIONES ---
+    # --- SLIDE 7: CONCILIACIÓN Y 3 DECISIONES ---
     s6 = prs.slides.add_slide(blank)
-    add_header(s6, "Conciliación financiera y 3 aprobaciones solicitadas", "Por qué el presupuesto de caja es más conservador que el retorno del caso y qué debe aprobar La Junta hoy", 6)
+    add_header(s6, "Conciliación financiera y 3 aprobaciones solicitadas", "Por qué el presupuesto de caja es más conservador que el retorno del caso y qué debe aprobar La Junta hoy", 7)
 
     add_card(
         s6, 0.6, 1.5, 5.8, 5.2,
@@ -382,5 +458,5 @@ def build_pptx(c1_path, c2_path):
 
 
 if __name__ == "__main__":
-    c1, c2 = make_charts()
-    build_pptx(c1, c2)
+    c1, c2, c3 = make_charts()
+    build_pptx(c1, c2, c3)

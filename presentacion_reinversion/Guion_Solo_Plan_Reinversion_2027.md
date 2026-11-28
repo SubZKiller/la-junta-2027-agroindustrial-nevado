@@ -1,6 +1,6 @@
 # Guion Individual — Plan de Reinversión Mensual 2027 (1 Expositor)
 
-- **Presentación asociada:** `Presentacion_Plan_Reinversion_2027.pptx` (6 diapositivas).
+- **Presentación asociada:** `Presentacion_Plan_Reinversion_2027.pptx` (7 diapositivas).
 - **Tiempo estimado:** 4 a 5 minutos.
 - **Objetivo:** Explicar de forma clara y sin tecnicismos cómo se completan los **COP 700 millones** faltantes de **I4** antes de julio y cómo se reinvierte mes a mes el flujo libre según el escenario real de caja.
 
@@ -33,7 +33,15 @@
 
 ---
 
-## Diapositiva 4 — Comparativo anual: Pesimista, Base y Positivo
+## Diapositiva 4 — Línea de tiempo 2027 y bifurcaciones mes a mes
+**Qué decir:**
+> «En esta línea de tiempo vemos el año completo con sus bifurcaciones automáticas:
+> - **Arriba (ruta Base/Positivo):** enero a marzo preparamos operación (`$0` comprometido); en **abril** cubrimos el 100 % de `I4` y abrimos reinversión; en **junio** revisamos `PRV-07` sin multa; en **julio** arranca `I4` con `+33 %` de café y verificamos márgenes; de **agosto a octubre** auditamos `OTIF ≥ 92 %` y recompras a 180 días; y en **noviembre–diciembre** protegemos el pico y cerramos el año.
+> - **Abajo (las bifurcaciones si algo cambia):** si en **abril** la Costa queda entre `501,7` y `699,9 millones`, entramos en **Pesimista**, cerramos `I4` en **mayo**, agotamos el tope de `150 millones` en **junio** y de **julio a diciembre** enviamos el 100 % a Tesorería. Si en cualquier mes cae el flujo, bajamos de porcentaje de inmediato, mientras subir exige **dos cierres seguidos**. Y si una cadena cae por debajo del **92 % OTIF**, Logística frena volumen y corrige entregas primero.»
+
+---
+
+## Diapositiva 5 — Comparativo anual: Pesimista, Base y Positivo
 **Qué decir:**
 > «¿Qué pasa si las ventas no salen como en el escenario Base? Aquí están los tres escenarios auditados:
 > - En **Pesimista** (`501,70 millones/mes` en la Costa), **I4 también queda cubierta antes de julio**: abril aporta **501,70 millones** y mayo completa los **198,30 millones** restantes. Por el tope financiero del escenario (`10.850 - 10.000 - 700`), solo reinvertimos **150 millones** entre mayo y junio, y desde julio hasta diciembre todo el retorno se guarda en caja, dejando **4.034,18 millones en Tesorería**.
@@ -42,7 +50,7 @@
 
 ---
 
-## Diapositiva 5 — ¿En qué se reinvierte? Reparto por área (`29 / 28 / 7 / 12 / 24 %`)
+## Diapositiva 6 — ¿En qué se reinvierte? Reparto por área (`29 / 28 / 7 / 12 / 24 %`)
 **Qué decir:**
 > «Para repartir el nuevo dinero de forma justa usamos los mismos pesos del Acta firmada, dividiendo el 48 % compartido de I4 en mitades iguales (`24 %` para Operaciones y `24 %` para Logística). Así cada área tiene un cupo claro y condicionado a resultados:
 > - **G1 Operaciones (`29 %` · `1.204,58 M` Base):** corrige fallas de arranque de I4, tutorías del turno noche y prepara el pico de diciembre.
@@ -54,7 +62,7 @@
 
 ---
 
-## Diapositiva 6 — Conciliación financiera y 3 aprobaciones solicitadas
+## Diapositiva 7 — Conciliación financiera y 3 aprobaciones solicitadas
 **Qué decir (cierre):**
 > «Un punto clave para Finanzas: el modelo anual proyecta un retorno Base de **15.530,5 millones**, pero este plan de gasto solo calendariza **9.007,38 millones**. ¿Por qué? Por pura prudencia contable: no sumamos todavía los **415,60 millones mensuales** adicionales de café desde julio ni los **789 millones** de sellado para evitar doble conteo, y tampoco tratamos las multas evitadas (**450 millones**) ni el CapEx ahorrado de I5 (**2.400 millones**) como si fueran efectivo en banco.
 >
