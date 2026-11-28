@@ -8,6 +8,20 @@
 
 ---
 
+## Plan completo de exposición (Orden de los 5 grupos · 10–12 min)
+
+| Turno | Expositor | Diapositiva(s) | Qué cubre | Tiempo |
+| :---: | :--- | :--- | :--- | :---: |
+| **1** | **Grupo 5 · Apertura (Tú)** | **Diapositiva 1** | **Saludo, acuerdo `5/5`, `COP 10.000 M` + Plan B `TR-05`, `ROI 55,3 %`** | **20 s** |
+| **2** | Grupo 4 · Expositor 1 | **Diapositiva 2** y **3** | Crisis Costa, cadenas `CL-00009` / `CL-00026` y rol de `I7` | 1–1,5 min |
+| **3** | Grupo 4 · Expositor 2 | **Diapositiva 4** y **6** | Recuperación `30 %–50 %` de margen sin descuentos y reinversión `12 %` | 1–1,5 min |
+| **4** | Grupo 1 (Operaciones) | **Diapositiva 2, 3 y 6** | Crisis Café (`83,4 %`), `I4` (`+33 %`), `I6` turno noche y Ley 1581 | 1,5–2 min |
+| **5** | Grupo 2 (Mantenimiento) | **Diapositiva 4** y **6** | `I1` en `ESP-L2-B` (`≈ 2,5 mm/s`), `I2` Fase 1 y aseguradora 2027 | 1,5–2 min |
+| **6** | Grupo 3 (Calidad) | **Diapositiva 4** y **6** | `67 %` del CNQ (`I3 + I1`), `PRV-07` sin multa (`300 M`) y auditoría | 1,5–2 min |
+| **7** | **Grupo 5 · Cierre (Tú)** | **Diapositiva 5, 7 y 8** | **Plan B `TR-05`, cierre `I4` (`700 M`), reinversión mensual y ROI** | **2–2,5 min** |
+
+---
+
 ## 1. Qué decir en la exposición (Texto listo para leer)
 
 > «Para cerrar, desde **Logística y Cadena de Suministro (Grupo 5)** integramos la operación física con la viabilidad financiera del plan.
