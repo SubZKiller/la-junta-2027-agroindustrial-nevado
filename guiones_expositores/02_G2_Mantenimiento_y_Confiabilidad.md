@@ -1,0 +1,36 @@
+# Guion Expositor — Grupo 2: Mantenimiento y Confiabilidad
+
+- **Iniciativas asignadas:** `I1` (`COP 1.800 M` · `18 %` Mesa, copatrocinada con G3, G4 y G5) + `I2` Fase 1 (`COP 1.000 M` · `10 %` Mesa).
+- **Tiempo sugerido:** ~1,5 a 2 minutos.
+- **Diapositivas de apoyo:** Diapositiva 2 (Diagnóstico `ESP-L2-B`), Diapositiva 3 (Acuerdo), Diapositiva 6 (Beneficio G2).
+
+---
+
+## 1. Qué decir en la exposición (Texto listo para leer)
+
+> «Desde **Mantenimiento y Confiabilidad (Grupo 2)**, el acuerdo resuelve nuestro riesgo más crítico respetando nuestra capacidad real de ejecución.
+>
+> En nuestros activos, la empacadora **ESP-L2-B** acumula **30 correctivos**, **412,8 horas de paro** y **COP 170,75 millones** en mantenimiento, además de **545 PQRS de sellado**. Con **I1 (COP 1.800 millones)** ejecutamos su reparación mayor y modernización, devolviéndola a **≈ 2,5 mm/s** —por debajo del umbral normal de **3,0 mm/s** y lejos de la parada obligatoria de **7,1 mm/s**— con **garantía de 3 años** (*parámetro del sobre G2*).
+>
+> Al mismo tiempo, cumplimos la restricción técnica del área: **solo contamos con técnicos para ejecutar un proyecto grande en 2027** (*parámetro del sobre G2*). Por eso ejecutamos **I1 completa** en 2027 y acotamos **I2 (Plataforma de Mantenimiento Predictivo 24h)** a su **Fase 1 por COP 1.000 millones**. Con ambos frentes demostramos control sobre activos críticos ante la aseguradora para **proteger la prima de 2027** y preparamos la reducción del **30 %–40 % de correctivos desde el año 2** (*parámetro del sobre G2*).»
+
+---
+
+## 2. Plan de acción mensual y fondeo de `I2` Fase 2 (`28 %` del nuevo cupo)
+
+La Fase 2 restante de `I2` (`COP 2.200 M` sobre un total de `3.200 M`) **no puede ejecutarse en 2027** por capacidad técnica, pero el **Plan de Reinversión Mensual 2027** asigna a **G2 el `28 %`** (`18 %` de `I1` + `10 %` de `I2`) para repuestos críticos, calibración de sensores y pre-fondeo de **2028**:
+
+| Escenario | Ahorro mensual reconocido G2 (`COP 170,75 M/año` base) | Cupo anual de reinversión G2 (`28 %`) | Cobertura anticipada de `I2` Fase 2 (`2.200 M`) |
+| :--- | :---: | :---: | :--- |
+| **Pesimista** (`60 %` desde abr) | `COP 8,54 M/mes` (`76,86 M/año`) | **`COP 42,00 M`** | Cubre repuestos críticos y calibración básica. |
+| **Base** (`80 %` desde abr) | `COP 11,38 M/mes` (`102,42 M/año`) | **`COP 1.162,99 M`** | Financia **52,9 %** de la Fase 2 para arrancar 2028 sin deuda. |
+| **Positivo** (`100 %` desde abr) | `COP 14,23 M/mes` (`128,07 M/año`) | **`COP 1.818,66 M`** | Financia **82,7 %** de la Fase 2 para completar `I2` en 2028. |
+
+---
+
+## 3. Respuestas rápidas si La Junta pregunta a Grupo 2
+
+- **¿Por qué no aprobaron `I2` completa (`COP 3.200 M`) desde este año?**
+  Porque nuestro equipo técnico solo puede ejecutar un proyecto grande en 2027 (*parámetro del sobre G2*). Aprobar ambas completas obligaría a posponer una a 2028 de todas formas y inmovilizaría capital hoy.
+- **¿El problema de sellado era de la película `PRV-12`?**
+  No. En `ESP-L4` y `MAR-L2` la misma película opera en tasa normal (~`0,30 %`); la falla ocurre exclusivamente en `ESP-L2-B` (~`1,13 %–1,23 %`), confirmando falla mecánica de la empacadora.
