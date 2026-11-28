@@ -31,9 +31,14 @@
 
 ---
 
-## 2. Plan de acción mensual y reinversión para G1 (`29 %` del nuevo cupo)
+## 2. Cómo el ROI de G1 apoya las áreas sin inversión en la Línea de Tiempo
 
-Según el **Plan de Reinversión Mensual 2027**, una vez cubiertos los `COP 700 M` faltantes de `I4`, Operaciones recibe el **`29 %`** del cupo mensual (`24 %` por la mitad de `I4` + `5 %` por `I6`):
+- **Aporte de G1 al fondo común:** Desde **abril**, `I6` aporta **`COP 25,24 M/mes`** (`COP 227,16 M` en 2027 Base; `50 %` en Pesimista) al flujo mensual que financia las iniciativas que quedaron parciales o sin presupuesto inicial (`I4` faltante `$700 M`, `I2` Fase 2 `$2.200 M` para 2028, y reactivación comercial `G4` sin `I8`).
+- **Línea de tiempo para G1 (`29 %` del cupo de reinversión):**
+  - **Ene–Mar:** Selección de cohorte turno noche y montaje inicial de `I4` (`$0` reinversión).
+  - **Abr–May:** El aporte de `G1` junto con `G5`, `G2` y `G3` completa los **`COP 700 M` faltantes de `I4`** (en **abril** en Base/Positivo; entre **abril y mayo** en Pesimista).
+  - **Jul–Nov:** Arranca `I4` (`+33 %` café). `G1` usa su `29 %` (`COP 1.204,58 M` Base / `1.883,58 M` Positivo) en fallas de arranque, tutorías y simulación del pico de diciembre.
+  - **Bifurcación:** En Pesimista (tope `$150 M`), `G1` recibe `COP 43,50 M` entre mayo y junio y el resto del año pasa a Tesorería.
 
 | Escenario | Retorno mensual reconocido G1 (desde abr) | Cupo anual de reinversión G1 (`29 %`) | Foco operativo mes a mes |
 | :--- | :---: | :---: | :--- |

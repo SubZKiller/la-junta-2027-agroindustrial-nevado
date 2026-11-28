@@ -37,7 +37,12 @@
 
 ---
 
-## 2. Tabla resumen para defender el flujo mensual y reinversión (`24 %` cupo G5)
+## 2. Línea de Tiempo y cómo el flujo conjunto cierra las áreas sin inversión (`24 %` cupo G5)
+
+- **Ene–Mar:** `TR-03` cumple contrato hasta marzo (multa `$0`, evita `$150 M`); en **marzo** Calidad puede generar `$121,09 M` en Positivo (retenidos en caja).
+- **Abril–Mayo (Cierre de `I4`):** `TR-05` arranca el 1-abr (`$0` CapEx, evitando `$2.400 M` de `I5`). El flujo de Costa (`$878,60 M/mes` Base / `$501,70 M/mes` Pesimista) cubre primero los **`COP 700 M` faltantes de `I4`** en **abril (Base/Positivo)** o entre **abril y mayo (Pesimista)**.
+- **Junio–Diciembre (Financiamiento de áreas pendientes):** Con `I4` cubierta, el flujo combinado de **G1 + G2 + G3 + G4 + G5** reparte el `25 % / 50 % / 60 %` (`COP 4.153,69 M` Base): financia el pre-fondeo de **`I2` Fase 2 (`28 %` = `1.162,99 M` Base)**, la reactivación comercial de **`G4` sin `I8` (`12 %` = `498,45 M` Base)** y el respaldo **`OTIF ≥ 92 %` de G5 (`24 %` = `996,90 M` Base)**.
+- **Bifurcaciones de control:** Bajar de escenario es inmediato al cierre si cae el flujo; subir exige **2 cierres consecutivos**. Si alguna cadena baja de `92 % OTIF`, G5 usa su `24 %` primero para corregir entregas antes de ampliar despachos.
 
 | Escenario | Flujo Costa desde abril | Mes de cierre `I4` (`700 M`) | Nueva reinversión total 2027 | Cupo anual G5 (`24 %`) | Caja retenida en Tesorería |
 | :--- | :---: | :---: | :---: | :---: | :---: |

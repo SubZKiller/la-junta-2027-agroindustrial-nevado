@@ -394,26 +394,26 @@ def build_pptx(c1_path, c2_path, c3_path):
         AMBER
     )
 
-    # --- SLIDE 6: REPARTO POR ÁREA ---
+    # --- SLIDE 6: CÓMO EL ROI DE CADA GRUPO APOYA LAS ÁREAS SIN INVERSIÓN ---
     s5 = prs.slides.add_slide(blank)
-    add_header(s5, "¿En qué se reinvierte? Reparto por área (29 / 28 / 7 / 12 / 24 %)", "El 48 % compartido de I4 se divide en mitades iguales (24 % G1 y 24 % G5) para financiar acciones clave", 6)
+    add_header(s5, "Cómo el ROI de cada grupo financia las áreas sin inversión", "El flujo conjunto (G1–G5) cubre I4 ($700 M) en abril/mayo y luego reparte el 25/50/60 % para fondear I2 Fase 2, G4 sin I8 y OTIF", 6)
 
     tbl5_shape = s5.shapes.add_table(6, 5, Inches(0.6), Inches(1.5), Inches(12.1), Inches(4.5))
     t5 = tbl5_shape.table
-    widths = [Inches(2.3), Inches(0.95), Inches(1.85), Inches(1.85), Inches(5.15)]
+    widths = [Inches(2.3), Inches(1.85), Inches(1.0), Inches(1.85), Inches(5.1)]
     for i, w in enumerate(widths):
         t5.columns[i].width = w
 
-    h5 = ["Área", "% Cupo", "Base (2027)", "Positivo (2027)", "Prioridad de gasto con la reinversión"]
+    h5 = ["Grupo / Aporte mensual", "Aporte 2027 (Base)", "% Cupo", "Cupo 2027 (Base)", "Área sin inversión que apoya en la línea de tiempo"]
     for i, h in enumerate(h5):
-        style_cell(t5.cell(0, i), h, bold=True, bg=NAVY, fg=WHITE, size=11, align=PP_ALIGN.CENTER if i in (1, 2, 3) else PP_ALIGN.LEFT)
+        style_cell(t5.cell(0, i), h, bold=True, bg=NAVY, fg=WHITE, size=10.5, align=PP_ALIGN.CENTER if i in (1, 2, 3) else PP_ALIGN.LEFT)
 
     rows5 = [
-        ["G1 · Operaciones", "29 %", "$1.204,58 M", "$1.883,58 M", "Corregir fallas de arranque de I4, tutorías turno noche y simular pico de diciembre."],
-        ["G2 · Mantenimiento", "28 %", "$1.162,99 M", "$1.818,66 M", "Repuestos críticos, sensores y pre-fondear Fase 2 de I2 ($2.200 M) para 2028 sin deuda."],
-        ["G3 · Calidad", "7 %", "$290,77 M", "$454,62 M", "Reforzar muestreo de lotes rechazados y pruebas en proveedores reincidentes (PRV-07)."],
-        ["G4 · Comercial", "12 %", "$498,45 M", "$779,40 M", "Seguimiento de cuentas con recompra cobrada a 180 días y margen positivo (sin descuentos)."],
-        ["G5 · Logística", "24 %", "$996,90 M", "$1.558,80 M", "Reservar cupos por cadena; si alguna cae < 92 % OTIF, priorizar corregir entregas antes de ampliar."],
+        ["G1 · Operaciones ($25,24 M/mes)", "$227,16 M (Abr–Dic)", "29 %", "$1.204,58 M", "Completa I4 (+$700 M) y estabiliza arranque de café + turno noche hasta dic."],
+        ["G2 · Mantenimiento ($11,38 M/mes)", "$102,42 M (Abr–Dic)", "28 %", "$1.162,99 M", "Destraba Costa (ESP-L2-B) y pre-fondea I2 Fase 2 ($2.200 M) para 2028 (52,9 % Base / 82,7 % Pos.)."],
+        ["G3 · Calidad ($85,60 M/mes)", "$770,40 M (Abr–Dic)", "7 %", "$290,77 M", "En Positivo aporta desde marzo ($121,09 M); sostiene fondo común y muestreo PRV-07."],
+        ["G4 · Comercial ($318,60 M/mes)", "$1.911,60 M (Jul–Dic)", "12 %", "$498,45 M", "Sustituye a I8 ($0 inicial): financia seguimiento a 180 d con margen positivo sin descuentos."],
+        ["G5 · Logística (TR-05 Costa)", "$5.995,80 M (Abr–Dic)", "24 %", "$996,90 M", "Evita I5 ($2.400 M), cierra I4 en abril/mayo y blinda OTIF ≥ 92 % en cadenas."],
     ]
     for r_i, row in enumerate(rows5, start=1):
         bg_c = WHITE if r_i % 2 == 1 else CARD_BG

@@ -32,7 +32,13 @@
 
 ---
 
-## 2. Cronograma de control comercial y reinversión (`12 %` del nuevo cupo)
+## 2. Cómo el ROI de G4 apoya las áreas sin inversión en la Línea de Tiempo
+
+- **Aporte de G4 al fondo común:** Desde **julio** (cuando arranca `I4` con `+33 %` de café), G4 aporta **`COP 318,60 M/mes` en Base** (`COP 1.911,60 M` Jul–Dic; `238,95 M/mes` en Pesimista; `398,24 M/mes` en Positivo) al flujo neto mensual que alimenta la reinversión de **todas las áreas** (incluyendo el **`28 %` para `I2` Fase 2 en 2028** y el **`24 %` de respaldo `OTIF` para G5**).
+- **Cómo sustituye a `I8` (sin presupuesto inicial) en la Línea de Tiempo:**
+  - **Ene–Jun:** Diagnóstico de cuentas y reactivación piloto (sin descuentos adicionales).
+  - **Jul–Oct:** Verificación de primeras recompras cobradas y margen real; contraste a **180 días** frente a la meta del `50 %` en Costa. G4 usa su **`12 %`** (`COP 498,45 M` Base / `779,40 M` Positivo; `18,00 M` tope Pesimista) para financiar seguimiento comercial sin haber pedido CapEx para `I8`.
+  - **Bifurcación:** Si una cuenta no muestra recompra cobrada con margen positivo, el cupo mensual de G4 vuelve a Tesorería.
 
 | Escenario | Recuperación de margen atribuida desde Julio | Cupo anual de reinversión G4 (`12 %`) | Uso permitido bajo política |
 | :--- | :---: | :---: | :--- |

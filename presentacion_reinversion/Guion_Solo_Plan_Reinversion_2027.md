@@ -50,15 +50,15 @@
 
 ---
 
-## Diapositiva 6 — ¿En qué se reinvierte? Reparto por área (`29 / 28 / 7 / 12 / 24 %`)
+## Diapositiva 6 — Cómo el ROI de cada grupo financia las áreas sin inversión (`29 / 28 / 7 / 12 / 24 %`)
 **Qué decir:**
-> «Para repartir el nuevo dinero de forma justa usamos los mismos pesos del Acta firmada, dividiendo el 48 % compartido de I4 en mitades iguales (`24 %` para Operaciones y `24 %` para Logística). Así cada área tiene un cupo claro y condicionado a resultados:
-> - **G1 Operaciones (`29 %` · `1.204,58 M` Base):** corrige fallas de arranque de I4, tutorías del turno noche y prepara el pico de diciembre.
-> - **G2 Mantenimiento (`28 %` · `1.162,99 M` Base):** compra repuestos críticos, calibra sensores y **pre-fondea más de la mitad de la Fase 2 de I2 (`2.200 M`)** para ejecutarla en 2028 sin pedir deuda.
-> - **G3 Calidad (`7 %` · `290,77 M` Base):** refuerza muestreo de lotes y pruebas a proveedores reincidentes tras la revisión de PRV-07 en junio.
-> - **G4 Comercial (`12 %` · `498,45 M` Base):** financia seguimiento de cuentas con recompra cobrada a 180 días y margen positivo, **sin descuentos adicionales**.
-> - **G5 Logística (`24 %` · `996,90 M` Base):** asegura cupos de transporte por cadena, con una regla estricta: si alguna cadena baja del **92 % OTIF**, G5 usa su cupo primero para corregir entregas antes de ampliar despachos.
-> Y si un área no presenta evidencia o compra justificada, su cupo no se gasta: vuelve a Tesorería.»
+> «Aquí conectamos el retorno de cada grupo con las áreas que quedaron sin presupuesto o parciales en el Acuerdo inicial:
+> - **G1 Operaciones (`$25,24 M/mes` desde abril · cupo `29 %`):** su ahorro de turno noche alimenta la bolsa que completa **I4 (`+$700 M`)** y luego financia la estabilización de la nueva línea hasta diciembre (`$1.204,58 M` Base).
+> - **G2 Mantenimiento (`$11,38 M/mes` Base · cupo `28 %`):** al reparar `ESP-L2-B` destraba las entregas en la Costa y acumula **`$1.162,99 M` en Base (`$1.818,66 M` en Positivo)** para **pre-fondear la Fase 2 de I2 (`$2.200 M`) en 2028** sin pedir deuda.
+> - **G3 Calidad (`$85,60 M/mes` Base · cupo `7 %`):** aporta desde abril en Base (y desde **marzo con `$121,09 M` en Positivo**), sosteniendo el fondo común y el control sobre `PRV-07`.
+> - **G4 Comercial (`$318,60 M/mes` desde julio · cupo `12 %`):** aunque **`I8` quedó en `$0`**, su propio cupo (`$498,45 M` Base) financia la reactivación comercial y seguimiento a 180 días **sin descuentos adicionales**.
+> - **G5 Logística (`TR-05` Costa · cupo `24 %`):** sustituye **`I5` (`$2.400 M`) sin CapEx**, cierra los `$700 M` de I4 en abril/mayo y blinda el **`OTIF ≥ 92 %`** en cadenas.
+> Y si un área no presenta evidencia o compra justificada, su cupo regresa automáticamente a Tesorería.»
 
 ---
 

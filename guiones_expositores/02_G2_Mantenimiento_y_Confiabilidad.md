@@ -31,9 +31,14 @@
 
 ---
 
-## 2. Plan de acción mensual y fondeo de `I2` Fase 2 (`28 %` del nuevo cupo)
+## 2. Cómo el ROI de G2 apoya las áreas sin inversión en la Línea de Tiempo
 
-La Fase 2 restante de `I2` (`COP 2.200 M` sobre un total de `3.200 M`) **no puede ejecutarse en 2027** por capacidad técnica, pero el **Plan de Reinversión Mensual 2027** asigna a **G2 el `28 %`** (`18 %` de `I1` + `10 %` de `I2`) para repuestos críticos, calibración de sensores y pre-fondeo de **2028**:
+- **Aporte de G2 al fondo común y a `I2` Fase 2:** Desde **abril**, `I1` aporta **`COP 11,38 M/mes`** Base (`60 % / 80 % / 100 %` de `COP 170,75 M/año` según escenario) y elimina `412,8 h` de paro + `545` PQRS de sellado, destrabando el flujo de Costa que cierra los **`COP 700 M` de `I4`**.
+- **Línea de tiempo para G2 (`28 %` del cupo de reinversión → pre-fondeo de `I2` Fase 2):**
+  - **Ene–Mar:** Programación de reparación mayor de `ESP-L2-B` (`I1`) e inicio de `I2` Fase 1 (`$1.000 M`).
+  - **Abr–May:** Comprobación del ahorro tras intervención; se cubren los `$700 M` de `I4` y se abre el cupo de reinversión.
+  - **May–Dic:** G2 aplica su `28 %` a repuestos críticos y calibración de sensores, y **acumula reserva para la Fase 2 de `I2` (`COP 2.200 M` pendientes)** en **2028**: `52,9 %` en Base (`COP 1.162,99 M`) y `82,7 %` en Positivo (`COP 1.818,66 M`) sin recurrir a deuda.
+  - **Bifurcación:** En Pesimista (tope `$150 M`), G2 recibe `COP 42,00 M` entre mayo y junio para repuestos críticos y calibración básica.
 
 | Escenario | Ahorro mensual reconocido G2 (`COP 170,75 M/año` base) | Cupo anual de reinversión G2 (`28 %`) | Cobertura anticipada de `I2` Fase 2 (`2.200 M`) |
 | :--- | :---: | :---: | :--- |

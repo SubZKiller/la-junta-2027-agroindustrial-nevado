@@ -36,4 +36,5 @@
 
 - **Causa mixta, no solo comercial:** La caída en la Costa no se arregla bajando precios; responde a tardanza de `TR-03` (`23,59 %`), sellado en `ESP-L2-B` (`545 PQRS`), humedad de `PRV-07` y quiebres de café.
 - **Protección de ingresos actuales:** Antes de buscar ventas nuevas, `I7` + `TR-05` protegen `COP 36.529,26 M` en las dos cadenas líderes para llevarlas de `87,6 %` a `≥ 92 % OTIF`.
-- **Transición hacia Expositor 2:** *«A continuación, mi compañero presenta la meta de recuperación de margen y cómo la reinversión mensual sostiene el seguimiento comercial en la Costa.»*
+- **Cómo apoya las áreas sin inversión en la Línea de Tiempo:** Al estabilizar el flujo de la Costa desde abril (junto con `TR-05`), permite completar los **`COP 700 M` de `I4`** en abril/mayo y prepara el terreno para financiar en el segundo semestre la **reactivación comercial (`I8`) sin presupuesto inicial** y la **Fase 2 de `I2`** con caja propia.
+- **Transición hacia Expositor 2:** *«A continuación, mi compañero presenta la meta de recuperación de margen y cómo la reinversión mensual en la línea de tiempo sostiene el seguimiento comercial y apoya las demás áreas.»*

@@ -31,9 +31,14 @@
 
 ---
 
-## 2. Plan de acción mensual y reinversión para G3 (`7 %` del nuevo cupo)
+## 2. Cómo el ROI de G3 apoya las áreas sin inversión en la Línea de Tiempo
 
-En el **Plan de Reinversión Mensual 2027**, Calidad recibe el **`7 %`** de la nueva reinversión mensual para reforzar muestreo de lotes rechazados y pruebas en proveedores reincidentes:
+- **Aporte de G3 al fondo común:** Calidad es el **primer área en aportar caja en escenario Positivo desde marzo (`COP 121,09 M`)**, y desde **abril en Base (`COP 85,60 M/mes`, `770,40 M` en 2027)**. Ese retorno alimenta la bolsa mensual que completa **`I4` (`$700 M`)**, pre-fondea **`I2` Fase 2 (`$2.200 M`)** y sostiene la reactivación comercial de **`G4` (sin `I8`)**.
+- **Línea de tiempo para G3 (`7 %` del cupo de reinversión):**
+  - **Ene–Mar:** Medición de costo de reproceso por lote; contraste de humedad y costo de `PRV-07`.
+  - **Abr–May:** Cierre de `I4` (`$700 M`) y refuerzo de muestreo de lotes rechazados.
+  - **Junio (Bifurcación `PRV-07`):** Vence el contrato sin multa (`$300 M` evitados). **SI** el ahorro en humedad supera el `+3 %` de sobreprecio, continúa `PRV-07` (`6 %` más barato); **SI no**, G3 usa su `7 %` para transición ordenada de proveedor.
+  - **Jul–Dic:** Pruebas concentradas en proveedores con reincidencias (`COP 290,77 M` Base / `454,62 M` Positivo; `10,50 M` tope Pesimista).
 
 | Escenario | Beneficio neto mensual reconocido G3 | Mes de inicio | Cupo anual de reinversión G3 (`7 %`) |
 | :--- | :---: | :---: | :---: |
