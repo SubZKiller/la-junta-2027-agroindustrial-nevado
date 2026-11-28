@@ -2,8 +2,9 @@
 
 - **Rol:** Segundo expositor de Comercial y Clientes (recuperación de margen tras corregir causas raíz, meta Costa y ejecución de reinversión).
 - **Iniciativa y respaldo:** `I7` (`COP 1.200 M`) respaldada por `I1` (sellado), `I3` (humedad), `I4` (café) y `TR-05` (entregas).
+- **Cuándo hablas:** **Turno 3** (después de **Grupo 4 · Expositor 1**; al terminar le das paso a **Grupo 1 · Operaciones**).
+- **En qué diapositivas hablas:** **Diapositiva 4** (bloque `I7 + TR-05` protegiendo `COP 36.529 M`) y **Diapositiva 6** (bloque Beneficio G4).
 - **Tiempo sugerido:** ~1 a 1,5 minutos.
-- **Diapositivas de apoyo:** Diapositiva 6 (Beneficio G4), Diapositiva 8 (Hoja de Ruta 2027).
 
 ---
 

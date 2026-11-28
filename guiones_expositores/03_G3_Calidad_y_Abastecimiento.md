@@ -1,8 +1,9 @@
 # Guion Expositor — Grupo 3: Calidad y Abastecimiento
 
 - **Iniciativas asignadas:** `I3` (`COP 700 M` · `7 %` Mesa, compartida con G5) + copatrocinio de `I1` (`COP 1.800 M` · `18 %` Mesa).
+- **Cuándo hablas:** **Turno 6** (después de **Grupo 2 · Mantenimiento**; al terminar le das paso a **Grupo 5 · Logística** para el cierre).
+- **En qué diapositivas hablas:** **Diapositiva 4** (bloque cuantitativo `I3` sobre `PRV-07` y `I1` sellado) y **Diapositiva 6** (bloque Beneficio G3).
 - **Tiempo sugerido:** ~1,5 a 2 minutos.
-- **Diapositivas de apoyo:** Diapositiva 2 (Diagnóstico CNQ), Diapositiva 4 (Justificación), Diapositiva 6 (Beneficio G3).
 
 ---
 

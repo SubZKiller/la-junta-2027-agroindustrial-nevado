@@ -1,9 +1,10 @@
 # Guion Expositor — Grupo 5: Logística, Plan B `TR-05`, Cobertura de `I4` y Cierre Financiero
 
-- **Rol:** Expositor de Logística y Cadena de Suministro + cierre financiero del Acuerdo Unificado y del Plan de Reinversión Mensual 2027.
+- **Rol:** Expositor de Logística y Cadena de Suministro + apertura breve y cierre financiero del Acuerdo Unificado y del Plan de Reinversión Mensual 2027.
 - **Iniciativas:** Copatrocinio de `I4` (`4.800 M`), `I1`, `I3`, `I7` + **Plan B `TR-05` (`COP 0` CapEx)**.
-- **Tiempo sugerido:** ~2 a 2,5 minutos (cierre de la presentación).
-- **Diapositivas de apoyo:** Diapositiva 5 (Plan B `TR-05` y cobertura `I4`), Diapositiva 7 (Evaluación Financiera), Diapositiva 8 (Hoja de Ruta y Respuestas).
+- **Cuándo hablas:** **Turno 1 (Apertura · 20 seg)** en **Diapositiva 1** (saludo y cifras titulares, dando paso a **Grupo 4 · Expositor 1**) y **Turno 7 (Cierre · 2 min)** después de **Grupo 3 · Calidad**.
+- **En qué diapositivas hablas:** **Diapositiva 1** (Portada, apertura), **Diapositiva 5** (Plan B `TR-05` y cobertura de `I4`), **Diapositiva 7** (Evaluación Financiera por Escenarios) y **Diapositiva 8** (Hoja de Ruta 2027 y cierre).
+- **Tiempo sugerido:** ~2 a 2,5 minutos en total.
 
 ---
 

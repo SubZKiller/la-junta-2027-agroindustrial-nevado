@@ -1,8 +1,9 @@
 # Guion Expositor — Grupo 2: Mantenimiento y Confiabilidad
 
 - **Iniciativas asignadas:** `I1` (`COP 1.800 M` · `18 %` Mesa, copatrocinada con G3, G4 y G5) + `I2` Fase 1 (`COP 1.000 M` · `10 %` Mesa).
+- **Cuándo hablas:** **Turno 5** (después de **Grupo 1 · Operaciones**; al terminar le das paso a **Grupo 3 · Calidad y Abastecimiento**).
+- **En qué diapositivas hablas:** **Diapositiva 4** (bloque cuantitativo `I1` sobre `ESP-L2-B`) y **Diapositiva 6** (bloque Beneficio G2).
 - **Tiempo sugerido:** ~1,5 a 2 minutos.
-- **Diapositivas de apoyo:** Diapositiva 2 (Diagnóstico `ESP-L2-B`), Diapositiva 3 (Acuerdo), Diapositiva 6 (Beneficio G2).
 
 ---
 

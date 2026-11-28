@@ -2,8 +2,9 @@
 
 - **Rol:** Primer expositor de Comercial y Clientes (diagnóstico de pérdida de ventas, retención de grandes cadenas y alcance de `I7`).
 - **Iniciativa principal:** `I7` — CRM y programa de recuperación de cadena (`COP 1.200 M` · `12 %` Mesa, compartida con G5).
-- **Tiempo sugerido:** ~1 a 1,5 minutos (seguido por el Expositor 2 de Grupo 4).
-- **Diapositivas de apoyo:** Diapositiva 2 (Crisis Costa y Riesgo Nacional), Diapositiva 3 (Acuerdo), Diapositiva 4 (Sustento Cuantitativo).
+- **Cuándo hablas:** **Turno 2** (después de la apertura de **Grupo 5** en Diapositiva 1; al terminar le das paso a **Grupo 4 · Expositor 2**).
+- **En qué diapositivas hablas:** **Diapositiva 2** (Diagnóstico Unificado — Crisis en Costa y Riesgo Nacional) y **Diapositiva 3** (presentación de `I7` en el Acuerdo).
+- **Tiempo sugerido:** ~1 a 1,5 minutos.
 
 ---
 

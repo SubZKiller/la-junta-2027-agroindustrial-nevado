@@ -1,8 +1,9 @@
 # Guion Expositor — Grupo 1: Operaciones de Planta
 
 - **Iniciativas asignadas:** `I4` (`COP 4.800 M` · `48 %` Mesa, compartida con G5) + `I6` (`COP 500 M` · `5 %` Mesa) + respaldo de `I1` (`ESP-L2-B`).
+- **Cuándo hablas:** **Turno 4** (después de **Grupo 4 · Expositor 2**; al terminar le das paso a **Grupo 2 · Mantenimiento**).
+- **En qué diapositivas hablas:** **Diapositiva 2** (bloque Crisis en Café), **Diapositiva 3** (resumen de `I4` e `I6` en el Acuerdo) y **Diapositiva 6** (bloque Beneficio G1).
 - **Tiempo sugerido:** ~1,5 a 2 minutos.
-- **Diapositivas de apoyo:** Diapositiva 2 (Crisis en Café), Diapositiva 3 (Acuerdo), Diapositiva 6 (Beneficio G1).
 
 ---
 
